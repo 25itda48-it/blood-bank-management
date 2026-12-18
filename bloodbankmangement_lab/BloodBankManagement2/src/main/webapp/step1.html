@@ -1,0 +1,77 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Blood Bank Donor Details</title>
+    <style>
+        body {
+            font-family: Arial;
+            background: #f2f2f2;
+        }
+
+        .container {
+            width: 400px;
+            margin: 50px auto;
+            padding: 25px;
+            background: white;
+            border-radius: 10px;
+        }
+
+        h2 {
+            color: darkred;
+            text-align: center;
+        }
+
+        input, select {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0 15px;
+            box-sizing: border-box;
+        }
+
+        button {
+            background: darkred;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h2>Blood Bank Donor Details</h2>
+
+    <form action="Step1Servlet" method="post">
+
+        <label>Donor Name:</label>
+        <input type="text" name="donorName"
+               pattern="[A-Za-z ]{3,40}" required>
+
+        <label>Blood Group:</label>
+        <select name="bloodGroup" required>
+            <option value="">Select Blood Group</option>
+            <option value="A+">A+</option>
+            <option value="A-">A-</option>
+            <option value="B+">B+</option>
+            <option value="B-">B-</option>
+            <option value="O+">O+</option>
+            <option value="O-">O-</option>
+            <option value="AB+">AB+</option>
+            <option value="AB-">AB-</option>
+        </select>
+
+        <button type="submit">Next</button>
+
+    </form>
+
+    <hr>
+    <p>Register Number: YOUR REGISTER NUMBER</p>
+
+</div>
+
+</body>
+</html>

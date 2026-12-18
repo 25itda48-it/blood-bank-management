@@ -1,0 +1,71 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Blood Bank Welcome</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background: #f2f2f2;
+        }
+
+        .container {
+            width: 400px;
+            margin: 70px auto;
+            padding: 25px;
+            background: white;
+            border-radius: 10px;
+            text-align: center;
+        }
+
+        h2 {
+            color: darkred;
+        }
+
+        input {
+            width: 90%;
+            padding: 10px;
+            margin: 15px 0;
+        }
+
+        button {
+            background: darkred;
+            color: white;
+            padding: 10px 25px;
+            border: none;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h2>Blood Bank Donor Welcome</h2>
+
+    <form action="SaveServlet" method="post">
+
+        <label>Enter Donor Username:</label>
+
+        <input type="text"
+               name="username"
+               pattern="[A-Za-z0-9]+"
+               placeholder="Enter username"
+               required>
+
+        <br>
+
+        <button type="submit">Submit</button>
+
+    </form>
+
+    <hr>
+
+    <p>Register Number: YOUR REGISTER NUMBER</p>
+
+</div>
+
+</body>
+</html>

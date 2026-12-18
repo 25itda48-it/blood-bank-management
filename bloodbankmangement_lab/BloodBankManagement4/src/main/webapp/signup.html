@@ -1,0 +1,94 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Blood Bank Donor Signup</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background: #f2f2f2;
+        }
+
+        .container {
+            width: 420px;
+            margin: 30px auto;
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+        }
+
+        h2 {
+            color: darkred;
+            text-align: center;
+        }
+
+        input, select {
+            width: 100%;
+            padding: 9px;
+            margin: 8px 0 15px;
+            box-sizing: border-box;
+        }
+
+        button {
+            background: darkred;
+            color: white;
+            padding: 10px;
+            width: 100%;
+            border: none;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h2>Blood Bank Donor Sign-up</h2>
+
+    <form action="SignupServlet" method="post">
+
+        <label>Username:</label>
+        <input type="text" name="username" required>
+
+        <label>Password:</label>
+        <input type="password" name="password" required>
+
+        <label>Email:</label>
+        <input type="email" name="email" required>
+
+        <label>Blood Group:</label>
+        <select name="bloodGroup" required>
+            <option value="">Select Blood Group</option>
+            <option>A+</option>
+            <option>A-</option>
+            <option>B+</option>
+            <option>B-</option>
+            <option>O+</option>
+            <option>O-</option>
+            <option>AB+</option>
+            <option>AB-</option>
+        </select>
+
+        <label>Last Donation Date:</label>
+        <input type="date" name="lastDonation">
+
+        <label>City:</label>
+        <input type="text" name="city" required>
+
+        <label>Phone:</label>
+        <input type="tel" name="phone"
+               pattern="[0-9]{10}" required>
+
+        <button type="submit">Sign Up</button>
+
+    </form>
+
+    <p>Already registered?
+        <a href="login.html">Login here</a>
+    </p>
+
+</div>
+
+</body>
+</html>
